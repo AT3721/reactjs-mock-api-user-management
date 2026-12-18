@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tommy",
+      "birthday": "1990-01-01"
+    },
+    {
+      "id": "2",
+      "name": "Jennie",
+      "birthday": "1995-03-12"
+    },
+    {
+      "id": "3",
+      "name": "Nguyen Thanh An",
+      "birthday": "2026-18-12"
+    },
+    {
+      "id": "oRQ-uADQKNI",
+      "name": "22321321312",
+      "birthday": "11213-12-22"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
